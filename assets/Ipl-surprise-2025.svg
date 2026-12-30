@@ -3,7 +3,7 @@
 <rect x="0" y="0" width="560" height="6" rx="3" fill="#f2cc60"><animate attributeName="opacity" values=".45;1;.45" dur="3.5s" repeatCount="indefinite"/></rect>
 <circle cx="505" cy="42" r="14" fill="#f2cc60" opacity=".25"><animate attributeName="r" values="10;20;10" dur="3s" repeatCount="indefinite"/></circle>
 <text x="28" y="52" font-family="Verdana,Arial,sans-serif" font-size="25" font-weight="800" fill="#ffffff">Ipl-surprise-2025</text>
-<text x="28" y="104" font-family="Verdana,Arial,sans-serif" font-size="16" fill="#c9d1d9">Open the repository to see the project.</text>
+<text x="28" y="104" font-family="Verdana,Arial,sans-serif" font-size="16" fill="#c9d1d9">An IPL themed surprise web page for 2025.</text>
 <text x="28" y="164" font-family="Verdana,Arial,sans-serif" font-size="16" fill="#f2cc60">● HTML</text>
 <text x="400" y="164" font-family="Verdana,Arial,sans-serif" font-size="16" fill="#e3b341">★ 3   ⑂ 0</text>
 </svg>
