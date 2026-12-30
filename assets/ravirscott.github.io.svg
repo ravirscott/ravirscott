@@ -1,9 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="560" height="190" viewBox="0 0 560 190">
-<rect width="560" height="190" rx="20" fill="#0d1117" stroke="#30363d"/>
-<rect x="0" y="0" width="560" height="6" rx="3" fill="#39d353"><animate attributeName="opacity" values=".45;1;.45" dur="4.5s" repeatCount="indefinite"/></rect>
-<circle cx="505" cy="42" r="14" fill="#39d353" opacity=".25"><animate attributeName="r" values="10;20;10" dur="3s" repeatCount="indefinite"/></circle>
-<text x="28" y="52" font-family="Verdana,Arial,sans-serif" font-size="25" font-weight="800" fill="#ffffff">ravirscott.github.io</text>
-<text x="28" y="104" font-family="Verdana,Arial,sans-serif" font-size="16" fill="#c9d1d9">The Ravir Scott website on GitHub Pages.</text>
-<text x="28" y="164" font-family="Verdana,Arial,sans-serif" font-size="16" fill="#39d353">● TypeScript</text>
-<text x="400" y="164" font-family="Verdana,Arial,sans-serif" font-size="16" fill="#e3b341">★ 2   ⑂ 0</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="460" viewBox="0 0 560 460">
+<rect width="560" height="460" rx="20" fill="#0b0f14"/>
+<rect x="14" y="14" width="532" height="272" rx="16" fill="#fbbf24"/>
+<g font-family="Verdana,Arial"><rect x="52" y="36" width="456" height="62" rx="14" fill="#fff"/><text x="86" y="66" font-size="22" font-weight="800" fill="#111">★ 2 stars</text><text x="86" y="90" font-size="15" fill="#666">on GitHub</text><rect x="52" y="112" width="456" height="62" rx="14" fill="#fff"/><text x="86" y="142" font-size="22" font-weight="800" fill="#111">⑂ 0 forks</text><text x="86" y="166" font-size="15" fill="#666">by other developers</text><rect x="52" y="188" width="456" height="62" rx="14" fill="#fff"/><text x="86" y="218" font-size="22" font-weight="800" fill="#111">↑ Last push</text><text x="86" y="242" font-size="15" fill="#666">Nov 29, 2026</text></g>
+<rect x="28" y="304" width="38" height="38" rx="8" fill="#fbbf24"/><text x="47" y="329" text-anchor="middle" font-family="Verdana,Arial" font-size="14" font-weight="800" fill="#111">TY</text>
+<text x="80" y="332" font-family="Verdana,Arial" font-size="25" font-weight="800" fill="#fff">ravirscott.github.io</text>
+<text x="28" y="356" font-family="Verdana,Arial" font-size="16" fill="#9ca3af">The Ravir Scott website on GitHub Pages.</text>
+<text x="28" y="432" font-family="Verdana,Arial" font-size="16" font-weight="700" fill="#fff">◎ View on GitHub</text>
+<text x="532" y="432" text-anchor="end" font-family="Verdana,Arial" font-size="16" fill="#e3b341">★ 2</text>
 </svg>
